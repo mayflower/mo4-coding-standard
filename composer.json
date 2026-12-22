@@ -31,13 +31,12 @@
     },
     "require-dev": {
         "ergebnis/composer-normalize": "^2.45",
-        "nikic/php-parser": "< 5.6.0",
         "phan/phan": "^6.0.0",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-strict-rules": "^2.0",
         "phpunit/phpunit": "^10.5.62 || ^11.5.51 || ^12.5.32",
-        "psalm/plugin-phpunit": "^0.19",
-        "vimeo/psalm": ">= 6.14.3"
+        "psalm/plugin-phpunit": "^0.19 || ^1.3",
+        "vimeo/psalm": "^6.21 || ^7.47"
     },
     "config": {
         "allow-plugins": {
